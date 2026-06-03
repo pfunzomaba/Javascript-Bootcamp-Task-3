@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signup Portal</title>
+
+   
+</head>
+<body>
+
+<div class="container">
+    <h2>Signup Portal</h2>
+
+    <form id="signupForm">
+
+        <div class="form-group">
+            <label>Username</label>
+            <input type="text" id="username">
+            <span class="error" id="usernameError"></span>
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="email">
+            <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="password">
+            <span class="error" id="passwordError"></span>
+        </div>
+
+        <div class="form-group">
+            <input type="checkbox" id="terms">
+            <label for="terms">Accept Terms & Conditions</label>
+            <br>
+            <span class="error" id="termsError"></span>
+        </div>
+
+        <button type="submit">Sign Up</button>
+    </form>
+
+    <button id="resendBtn" disabled>
+        Resend Verification (10)
+    </button>
+
+    <hr>
+
+    <button onclick="runSynchronousDemo()">
+        Run Synchronous Demo
+    </button>
+
+    <button onclick="displayStudents()">
+        Load Students After 3 Seconds
+    </button>
+
+    <div id="students"></div>
+</div>
+
+<script src="validation.js"></script>
+<script src="async.js"></script>
+
+</body>
+</html>
